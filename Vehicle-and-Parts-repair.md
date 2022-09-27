@@ -5,6 +5,6 @@ Repairs are performed by itemizing the damaged object in question (be it a vehic
 ![Valid Vs Invalid](https://i.imgur.com/L9NaZk1.png)
 
 ### Immersive Vehicles Vanity
-In IVV, items are almost always repaired using a combination of the Duct Tape item as well as additional items consisting from theit crafting recipes alongside unique repair-specific parts such as Motor Oil or Body Panels.
+In IVV, items are almost always repaired using a combination of the Duct Tape item as well as additional items consisting from their crafting recipes alongside unique repair-specific parts such as Motor Oil or Body Panels.
 \
 ![Superior Repair Capabilities](https://i.imgur.com/S8t0kvq.png)
