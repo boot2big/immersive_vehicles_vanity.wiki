@@ -1,8 +1,9 @@
 ## IVLabs ACIVE
 To be written
+Fast useful supervehicle with weapons
 ## Handguns
 Powerful handheld ranged weapons for quick removal of any hostile mobs or players.\
-Usually best left as a last resort\n
+Usually best left as a last resort
 ### Crafting
 Recipes for handguns and their ammos are fairly simple, though ammo costs will add up quickly depending on which weapon it's being crafted for.
 ### Loading & Firing
