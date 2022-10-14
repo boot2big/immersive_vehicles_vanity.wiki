@@ -11,4 +11,13 @@ Some guns are equipped with a scope for long-range firing.
 ## Pointless Button
 It has no use, and is absolutely pointless.
 ## Seat NPCs
-To be written
+On complying seats, there are NPC display parts that can be installed to simulate real friends, or for the creative machinima makers, drivers!\
+Note that these NPC parts _cannot_ and _will not_ drive your vehicle for you, despite what the next header is implying. That's simply not possible yet.\
+However, anyone who implements such capabilities will definitely be the first to get a beta featuring such a feature.
+###Driving
+Again, despite _not_ being able to drive vehicles, they can be set up to hold and turn the wheel as if they were.
+Simply place a non-custom skin NPC into a seat and right click its head, and just like that you're only a third of the way from MTS self driving cars! (You'll still need information input and output, but you've at least got the looks...
+###Custom Skins
+There are non-driving NPCs (due to MTS textbox limits) that can have custom skins specified, in case you have real friends who aren't online!\
+Just like other custom texture features in IVV and MTS in general, they will require a direct link to a PNG, JPEG or GIF, *and* these will need to be mapped to a standard Minecraft Classic/Slim skin sheet rather than just any non-64x64 image.\
+Additionally, transparency doesn't quite work well with imageURL meshes. Sorry!
