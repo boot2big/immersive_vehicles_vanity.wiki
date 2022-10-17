@@ -1,6 +1,18 @@
 ## IVLabs ACIVE
+The IVLabs Autonomous Computer Integrated Vehicular Enforcer (ACIVE) is a weaponized, fairly armored supercar capable of feats ranging from blistering takeoff and maximum speeds to leaping over obstacles using the turbo-boost jump.\
+While expensive and not fully self-autonomous, it is an extremely useful vehicle that can be quite dangerous in the hands of certain pilots.\
+(And hey, I'd like to see _you_ make a self-driving and sentient vehicle using MTS jsons... or in general!)
+### Weapons
+ACIVE comes equipped with three separate guns with their own form of firepower.\
+|Weapon|Ammo Capacity|Ammo Type|Function|
+|-|-|-|-|
+|Machine Guns|500|7.62x60mm|Dual machine guns with a fire rate of 1200 rounds per minute, a general offense/defense weapon.|
+|Missile Launcher|20|20x140mm|Rapid fire lock-on capable missile system with a fire rate of 120 rounds per minute, a great offense weapon. Ideally only a last resort|
+|Flare Countermeasures|40|25x85mm|Emergency missile anti-lockon countermeasure with a fire rate of 20 rounds per minute firing two flares per shot, although they are fired at an upward angle, a great defense weapon.|
+### Boost
 To be written
-Fast useful supervehicle with weapons
+### Emotion
+To be written
 ## Handguns
 Powerful handheld ranged weapons for quick removal of any hostile mobs or players.\
 Usually best left as a last resort
