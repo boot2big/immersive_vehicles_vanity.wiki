@@ -10,7 +10,8 @@ ACIVE comes equipped with three separate guns with their own form of firepower.\
 |Missile Launcher|20|20x140mm|Rapid fire lock-on capable missile system with a fire rate of 120 rounds per minute, a great offense weapon. Ideally only a last resort|
 |Flare Countermeasures|40|25x85mm|Emergency missile anti-lockon countermeasure with a fire rate of 20 rounds per minute firing two flares per shot, although they are fired at an upward angle, a great defense weapon.|
 ### Boost
-To be written
+When the turbo-boost feature is activated on ACIVE, all ACIVE-specific engines (Turbojet V8, Magnitrox MkII) will increase their fuel consumption and maximum RPM respectively, and the turbo-boost jump will take the place of the horn control.\
+The jump function can only be used after all four wheels have been on the ground for a short period, and while any of the engines are running to create pressure in the Super-Hydraulics system. Each jump sends ACIVE roughly four blocks into the air regardless of forward/sideways heading!
 ### Emotion
 To be written
 ## Handguns
