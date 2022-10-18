@@ -1,6 +1,6 @@
 ## How It Works
-Repairs are performed by itemizing the damaged object in question (be it a vehicle, engine, decorative block or otherwise) and bringing them to their appropriate crafting bench, where a wrench icon will appear on the item in question should it have an available repair recipe.
-\
+Repairs are performed by itemizing the damaged object in question (be it a vehicle, engine, decorative block or otherwise) and bringing them to their appropriate crafting bench, then navigating to their crafting recipe.\
+If a blue wrench appears on its recipe, this item can be repaired! Otherwise, 
 ![Bench Garage](https://i.imgur.com/5Cyt5vG.png)\
 ![Valid Vs Invalid](https://i.imgur.com/L9NaZk1.png)
 
