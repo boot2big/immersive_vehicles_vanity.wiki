@@ -10,4 +10,5 @@ https://www.reddit.com/r/mtstoolbox/
 # Frequently Asked Questions
 |Question|Answer|
 |-|-|
+|Some shaders don't work properly with vehicle windows, how do I fix this?|Disable `innerWindows` in MTS's configuration, either in mtsconfig.json or through the in-game menu.|
 |Why does the shotgun/revolver reload while firing?|These guns try to reload whenever they can rather than doing so when they have reached 0% ammo. However I do not have any control on whether they reload while firing or not, only whether they take an immediate reload behavior or wait until they're empty. Sorry!|
