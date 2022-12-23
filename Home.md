@@ -11,5 +11,6 @@ https://www.reddit.com/r/mtstoolbox/
 |Question|Answer|
 |-|-|
 |This mod overrides some of my game's assets, how do I stop this?|Asset overrides are an opt-in system when you use the 1.12.2 Java edition of IVV, and should not load into the game if you use the default version-agnostic edition of IVV|
+|Certain tooltips or item names do not display correctly, how do I fix this?|Remove all entries of `mtslanguage_[ingamelanguage].json` from your config folder|
 |Some shaders don't work properly with vehicle windows, how do I fix this?|Disable `innerWindows` in MTS's configuration, either in mtsconfig.json or through the in-game menu|
 |Why does the shotgun/revolver reload while firing?|These guns try to reload whenever they can rather than doing so when they have reached 0% ammo. However I do not have any control on whether they reload while firing or not, only whether they take an immediate reload behavior or wait until they're empty. Sorry!|
