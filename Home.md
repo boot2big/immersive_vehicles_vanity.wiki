@@ -10,7 +10,6 @@ https://www.reddit.com/r/mtstoolbox/
 # Frequently Asked Questions
 |Question|Answer|
 |-|-|
-|This mod overrides some of my game's assets, how do I stop this?|Asset overrides are an opt-in system when you use the 1.12.2 Java edition of IVV, and should not load into the game if you use the default version-agnostic edition of IVV|
 |Certain tooltips or item names do not display correctly, how do I fix this?|Remove all entries of `mtslanguage_[ingamelanguage].json` from your config folder|
 |The guns do not load into the world properly, I'm holding two at once!|This is a common but hard to find bug with the core mod and unfortunately the only solution is death (or sometimes reloading the world fixes it as well)|
 |Some shaders don't work properly with vehicle windows, how do I fix this?|Disable `innerWindows` in MTS's configuration, either in mtsconfig.json or through the in-game menu|
