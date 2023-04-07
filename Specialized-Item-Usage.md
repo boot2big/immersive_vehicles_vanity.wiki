@@ -8,7 +8,9 @@ Right clicking on an NPC part's head will switch it from passenger animations to
 ### Custom Skins
 Refer to the [Custom ImageURL Help Page](https://github.com/boot2big/immersive_vehicles_vanity/wiki/Custom-ImageURL-Functionality) for more information on custom NPC skins.
 ## Engine Modifications
-Increases engine performance for higher top speed and faster acceleration
+Increases engine performance for higher top speed and faster acceleration.\
+Installed using the Engine Tuning Bench if the engine is compatible.\
+![image](https://user-images.githubusercontent.com/53581325/230677306-15629819-c60b-4aee-a4ff-2bb6e89650bd.png)
 ### Fuel Ratio Mapper
 More efficient fuel-to-air ratio at specific RPMs to maximize power.
 ### Valvetrain Upgrade
