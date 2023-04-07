@@ -7,6 +7,18 @@ However, commendations to anyone who figures out how to implement self-driving v
 Right clicking on an NPC part's head will switch it from passenger animations to driver animations, which simulate the appearance of a real driving player.
 ### Custom Skins
 Refer to the [Custom ImageURL Help Page](https://github.com/boot2big/immersive_vehicles_vanity/wiki/Custom-ImageURL-Functionality) for more information on custom NPC skins.
+## Engine Modifications
+Increases engine performance for higher top speed and faster acceleration
+### Fuel Ratio Mapper
+More efficient fuel-to-air ratio at specific RPMs to maximize power.
+### Valvetrain Upgrade
+Reinforces the engine's valvetrain so that the cams (or pushrods) can move faster without sustaining damage.\
+Slightly increases engine's maximum safe RPM
+### Forced Induction
+A forced induction device is powered by the flow of exhaust gases, using this energy to compress the intake gas and forcing more air into the engine in order to produce more power.
+### Transmission Final Gear Ratio
+A gearbox's final gear ratio _before_ reaching the vehicle's driven axle(s).\
+Lower gear ratios can provide a higher top speed while higher gear ratios can provide more mechanical torque.
 ## Handguns
 Powerful handheld ranged weapons for quick removal of any hostile mobs or players.\
 Usually best left as a last resort
