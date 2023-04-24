@@ -11,5 +11,5 @@ https://www.reddit.com/r/mtstoolbox/
 |Question|Answer|
 |-|-|
 |Certain tooltips or item names do not display correctly, how do I fix this?|Remove all entries of `mtslanguage_[ingamelanguage].json` from your config folder|
-|The guns do not load into the world properly, I'm holding two at once!|This is a common but hard to find bug with the core mod and unfortunately the only solution is death (or sometimes reloading the world fixes it as well)|
+|The guns do not load into the world properly, I'm holding two at once!|This is a common but hard to find bug with the core mod, reload the world/server or forcibly respawn your character through any means convenient.|
 |Some shaders don't work properly with vehicle windows, how do I fix this?|Disable `innerWindows` in MTS's configuration, either in mtsconfig.json or through the in-game menu|
