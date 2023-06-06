@@ -22,3 +22,38 @@ Door animations in IVV use the `hatch_` prefix instead of `door_`, as this preve
 |`vehicle_wheels_locked`|Used for wheel physics/animations which show that the wheels have locked up|
 |`vehicle_has_ac`|Vehicle has an air conditioning system|
 |`vehicle_is_convertable`|Vehicle has a convertible hard/soft top, sunroof, T-tops, etc.|
+## Examples of VMs/CVs used for Custom Variables
+### Variable Modifiers
+Odometer
+```
+    {
+      "variable": "vehicle_odometer",
+      "maxValue": 2.14748365E9,
+      "animations": [
+        {
+          "animationType": "translation",
+          "variable": "speed",
+          "axis": [0.0,1.3889E-5,0.0]
+        }
+      ]
+    },
+```
+### Constant Variables
+Variables marked with `//*` must be set to 1, otherwise they may not work correctly!
+
+Engine Bench dyno stats
+```
+  "constantValues": {
+    "engine_obdiii_present": 1.0,//*
+    "engine_obdiii_horsepower": 239.0,
+    "engine_obdiii_torque": 282.0
+  },
+```
+Vehicle stats
+```
+  "constantValues": {
+    "vehicle_size": 0.125,
+    "vehicle_has_ac": 1.0,//*
+    "vehicle_is_convertable": 1.0//*
+  },
+```
