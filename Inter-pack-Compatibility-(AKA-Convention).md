@@ -1,6 +1,21 @@
 In general, Immersive Vehicles Vanity uses convention standards from the Trin pack series (TCP, TPP, etc).
 However as an upcoming and innovative pack, new features and parts being added means that some parts may not be compatible with other packs yet.
 
-I have not gotten around to writing a guide on getting these parts compatible with your pack if this may happen to interest you, however if you reach out to me directly then I would be more than willing to help you with this!
+For parts positioning there are centering guide models in `/resources/modeltemplates/` consisting of the in-game models, modified to help with positioning, rotating and re-scaling them as necessary.
 
-If I cannot currently help you, there's always centering guide models in `/resources/modeltemplates/` consisting of the in-game models, modified to help with positioning, rotating and re-scaling them as necessary.
+## Custom Variables
+### Interactional
+|Variable|Note|
+|Placeholder|Not written yet|
+
+Door animations in IVV use the `hatch_` prefix instead of `door_`, as this prevents them form automatically closing when the vehicle starts moving while still being somewhat readable.
+### Animational
+|Variable|Note|
+|engine_revlimit_backfire|Used for backfire pop noises, tends to be referenced by the vehicle for visual backfiring|
+|vehicle_odometer|Displays this vehicle's distance traveled since initial creation|
+### Functional
+|Variable|Note|
+|vehicle_size|Positive value indicates this vehicle is larger than average while negative values indicate that this vehicle is smaller|
+|vehicle_wheels_locked|Used for wheel physics/animations which show that the wheels have locked up|
+|vehicle_has_ac|Vehicle has an air conditioning system|
+|vehicle_is_convertable|Vehicle has a convertible hard/soft top, sunroof, T-tops, etc.|
