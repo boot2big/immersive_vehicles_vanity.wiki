@@ -15,14 +15,14 @@ Door animations in IVV use the `hatch_` prefix instead of `door_`, as this preve
 |-|-|
 |`engine_revlimit_backfire`|Used for backfire pop noises, tends to be referenced by the vehicle for visual backfiring|
 |`vehicle_odometer`|Displays this vehicle's distance traveled since initial creation|
+|`vehicle_radiator_size`|0-5, what size of radiator to use|
 ### Functional
 |Variable|Note|
 |-|-|
-|`vehicle_size`|Positive value indicates this vehicle is larger than average while negative values indicate that this vehicle is smaller|
-|`vehicle_radiator_size`|What size of radiator to use, between 1 and 5|
-|`vehicle_wheels_locked`|Used for wheel physics/animations which show that the wheels have locked up|
-|`vehicle_has_ac`|Vehicle has an air conditioning system|
-|`vehicle_is_convertable`|Vehicle has a convertible hard/soft top, sunroof, T-tops, etc.|
+|`vehicle_size`|Generally -1 to 1, positive value indicates this vehicle is larger than average while negative values indicate that this vehicle is smaller|
+|`vehicle_wheels_locked`|Boolean, used for wheel physics/animations which show that the wheels have locked up|
+|`vehicle_has_ac`|Boolean, vehicle has an air conditioning system|
+|`vehicle_is_convertable`|Boolean, vehicle has a convertible hard/soft top, sunroof, T-tops, etc.|
 ## Examples of VMs/CVs used for Custom Variables
 ### Variable Modifiers
 Odometer
