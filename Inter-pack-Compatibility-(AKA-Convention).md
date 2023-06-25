@@ -7,7 +7,7 @@ For parts positioning there are centering guide models in `/resources/modeltempl
 ### Interactional
 |Variable|Note|
 |-|-|
-|Placeholder|Not written yet|
+|hatch_*|left/right,frontleft/frontright/rearleft/rearright|
 
 Door animations in IVV use the `hatch_` prefix instead of `door_`, as this prevents them form automatically closing when the vehicle starts moving while still being somewhat readable.
 ### Animational
@@ -19,6 +19,7 @@ Door animations in IVV use the `hatch_` prefix instead of `door_`, as this preve
 |Variable|Note|
 |-|-|
 |`vehicle_size`|Positive value indicates this vehicle is larger than average while negative values indicate that this vehicle is smaller|
+|`vehicle_radiator_size`|What size of radiator to use, between 1 and 5|
 |`vehicle_wheels_locked`|Used for wheel physics/animations which show that the wheels have locked up|
 |`vehicle_has_ac`|Vehicle has an air conditioning system|
 |`vehicle_is_convertable`|Vehicle has a convertible hard/soft top, sunroof, T-tops, etc.|
