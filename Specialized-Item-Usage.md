@@ -7,6 +7,8 @@ However, commendations to anyone who figures out how to implement self-driving v
 Right clicking on an NPC part's head will switch it from passenger animations to driver animations, which simulate the appearance of a real driving player.
 ### Custom Skins
 Refer to the [Custom ImageURL Help Page](https://github.com/boot2big/immersive_vehicles_vanity/wiki/Custom-ImageURL-Functionality) for more information on custom NPC skins.
+## Parts Slot Converters
+These will usually have tooltips that indicate the slots they fit in, along with the ones they unlock afterwards.\
 ## Engine Modifications
 Increases engine performance for higher top speed and faster acceleration.\
 Installed by placing an engine onto the Engine Tuning Bench, as long as the engine in question is compatible with IVV engine modifications.\
@@ -21,9 +23,8 @@ Reinforces the engine's valvetrain so that the cams (or pushrods) can move faste
 Slightly increases engine's maximum safe RPM
 ### Forced Induction
 A forced induction device is powered by the flow of exhaust gases, using this energy to compress the intake gas and forcing more air into the engine in order to produce more power.
-### Transmission Final Gear Ratio
-A gearbox's final gear ratio _before_ reaching the vehicle's driven axle(s).\
-Lower gear ratios can provide a higher top speed while higher gear ratios can provide more mechanical torque.
+### Transmission
+Most IVV engines come with a swappable gearbox, by default they will come with the 4-speed automatic transmission unless a newly-crafted engine is being placed into a vehicle meant to come with another transmission.
 ## Handguns
 Powerful handheld ranged weapons for quick removal of any hostile mobs or players.\
 Usually best left as a last resort
