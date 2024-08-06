@@ -2,7 +2,7 @@ To override the Engine Bench's auto-calculated performance values, include the f
 
 The following section pertains to the VM package used for enhanced immersion, and as such will not function without them. See the templates directory within the repo
 
-# Automatic power and fuel consumption parameters
+### Automatic power and fuel consumption parameters
 |Variable|Value|Note|
 |-|-|-|
 |engine_obdiii_present|1.0|Should always be 1.0 (true) to allow for internal modifiers and external lookups to function properly|
