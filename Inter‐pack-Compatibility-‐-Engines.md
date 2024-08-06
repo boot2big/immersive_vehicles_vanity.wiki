@@ -1,0 +1,1 @@
+Bench: For manually set bench values to display instead of auto-calculated ones, include a constant of x with a value of 1.0, and use `engine_obdiii_horsepower` and `engine_obdiii_torque`
