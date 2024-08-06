@@ -9,6 +9,6 @@ For miscellaneous tips in regards to the general core mod MTS/IV, check their of
 |Question|Answer|
 |-|-|
 |Certain tooltips or item names do not display correctly, how do I fix this?|Remove all entries of `mtslanguage_[ingamelanguage].json` from your config folder|
-|The guns do not load into the world properly, I'm holding two at once!|This is an uncommon bug to encounter within the core mod, reload the world/server or forcibly respawn your character through any means convenient.|
+|The guns do not load into the world properly, I'm holding two at once or I only see the item texture!|This is an uncommon bug to encounter within the core mod, reload the world/server or forcibly respawn your character through any means convenient.|
 |Some shaders don't work properly with vehicle windows, how do I fix this?|Disable `innerWindows` in MTS's configuration, either in mtsconfig.json or through the in-game menu|
 |Why don't the odometers work on other vehicles?|Most vehicles from other packs have not had a specific variableModifier implemented that allows the odometer to function properly. Sorry!|
